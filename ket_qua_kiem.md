@@ -1,7 +1,7 @@
 # Phiếu ghi kết quả kiểm
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Hồ Gia Bảo
+Lớp: CNTT 1
 Ngày kiểm: 17/12/2026
 Trình duyệt và phiên bản: Chromium 150 (Electron 43.8.9)
 
